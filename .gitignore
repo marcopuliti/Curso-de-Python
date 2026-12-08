@@ -1,0 +1,15 @@
+# Carpeta y estado personales de cada alumno
+mi_trabajo/
+.curso_estado.json
+
+# Archivos que generan las clases al ejecutarse
+datos_clase/
+saludos.py
+conversor.py
+geometria.py
+mi_tienda/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.tmp_actualizar
