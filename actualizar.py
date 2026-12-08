@@ -69,7 +69,7 @@ def _archivos_del_zip(carpeta: Path) -> dict:
     for p in raiz.rglob("*"):
         if p.is_file():
             rel = p.relative_to(raiz).as_posix()
-            if rel.startswith(("mi_trabajo/", ".git/")):
+            if rel.startswith(("mi_trabajo/", ".git/", "herramientas/")):
                 continue
             archivos[rel] = p
     return archivos

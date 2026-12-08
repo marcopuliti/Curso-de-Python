@@ -13,3 +13,6 @@ mi_tienda/
 __pycache__/
 .ipynb_checkpoints/
 *.tmp_actualizar
+
+# Herramientas del profe
+herramientas/png/
